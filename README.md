@@ -2,7 +2,7 @@
 
 English · [简体中文](README.zh-CN.md)
 
-Reusable instructions for working with coding agents on new or existing software projects. They cover how to agree on a change, implement it, and check it against the agreed requirements. Projects with a web interface can also use the companion design guide.
+Reusable instructions for working with coding agents on new or existing software projects. They cover how to agree on a change, implement it, and check it against the agreed requirements. Companion guides cover frontend UI design and components as well as backend system architecture and design.
 
 ## Use in your project
 
@@ -11,7 +11,8 @@ Copy the files to the following paths, relative to your project root. If a file 
 | Source | Destination | What it covers |
 | --- | --- | --- |
 | [AGENTS.md](AGENTS.md) | `AGENTS.md` | Project setup, specifications, agent roles, verification, and Git workflow |
-| [web-design.md](web-design.md) | `.ai/rules/web-design.md` | Page copy and layout, UI component reuse, and consistent interactions |
+| [frontend-design.md](frontend-design.md) | `.ai/rules/frontend-design.md` | Interface copy and layout, UI component reuse, and consistent interactions |
+| [backend-design.md](backend-design.md) | `.ai/rules/backend-design.md` | Domain models, module boundaries, API contracts, service responsibilities, and database design |
 
 You can start with a request like this.
 

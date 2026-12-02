@@ -2,7 +2,7 @@
 
 [English](README.md) · 简体中文
 
-一套可在新旧软件项目中复用的编码 Agent 协作规范，约定如何明确需求、实施修改并按约定验收。有 Web 界面的项目还可以使用配套的网页设计规范。
+一套可在新旧软件项目中复用的编码 Agent 协作规范，约定如何明确需求、实施修改并按约定验收。项目可按需采用配套的前端界面与组件规范、后端系统架构与设计规范。
 
 ## 在项目中使用
 
@@ -11,7 +11,8 @@
 | 源文件 | 目标位置 | 主要内容 |
 | --- | --- | --- |
 | [AGENTS.md](AGENTS.md) | `AGENTS.md` | 项目接入、需求规格、Agent 分工、验证与 Git 工作流 |
-| [web-design.md](web-design.md) | `.ai/rules/web-design.md` | 网页文案与布局、UI 组件复用和交互一致性 |
+| [frontend-design.md](frontend-design.md) | `.ai/rules/frontend-design.md` | 界面文案与布局、UI 组件复用和交互一致性 |
+| [backend-design.md](backend-design.md) | `.ai/rules/backend-design.md` | 业务建模、模块边界、接口契约、服务层职责与数据库设计 |
 
 第一次使用时，可以这样向 Agent 提需求。
 

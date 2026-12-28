@@ -2,15 +2,19 @@
 
 [English](README.md) · 简体中文
 
-一套可在新旧软件项目中复用的编码 Agent 协作规范，约定如何明确需求、实施修改并按约定验收。项目可按需采用配套的前端界面与组件规范、后端系统架构与设计规范。
+一套适用于新旧软件项目的编码 Agent 协作规范，由一份主文件和六份专项规范组成。
 
 ## 在项目中使用
 
-将文件复制到目标项目的以下位置，路径均相对于项目根目录。若目标文件已存在，请将适用条款合并到项目原有规范中。
+本仓库的七份文件都在根目录。请将它们全部复制到目标项目的以下位置；如果已有同名文件，先合并规则，不要直接覆盖。每个 Agent 启动时都必须完整阅读 `AGENTS.md` 和六份专项规范，不按任务类型选读。
 
 | 源文件 | 目标位置 | 主要内容 |
 | --- | --- | --- |
-| [AGENTS.md](AGENTS.md) | `AGENTS.md` | 项目接入、需求规格、Agent 分工、验证与 Git 工作流 |
+| [AGENTS.md](AGENTS.md) | `AGENTS.md` | 启动必读、Agent 分工、通用开发约束、验证与交付 |
+| [project-setup.md](project-setup.md) | `.ai/rules/project-setup.md` | 新项目初始化与已有项目接入 |
+| [spec-workflow.md](spec-workflow.md) | `.ai/rules/spec-workflow.md` | 需求规格、决策、交接、验收与返工 |
+| [git-workflow.md](git-workflow.md) | `.ai/rules/git-workflow.md` | Git 授权、分支、提交、推送、PR 与同步 |
+| [readme-writing.md](readme-writing.md) | `.ai/rules/readme-writing.md` | README 写作与项目文档维护 |
 | [frontend-design.md](frontend-design.md) | `.ai/rules/frontend-design.md` | 界面文案与布局、UI 组件复用和交互一致性 |
 | [backend-design.md](backend-design.md) | `.ai/rules/backend-design.md` | 业务建模、模块边界、接口契约、服务层职责与数据库设计 |
 
